@@ -1,5 +1,22 @@
 [
   {
+    "version": "1.2",
+    "date": "20.12.2026",
+    "items": [
+      "Erwartungen können Formeln enthalten (Klick öffnet den Editor mit Formel-Knopf).",
+      "Erwartungshorizont kompakter: Lösung immer sichtbar, Kompetenzen rechts daneben, Aufgabenpunkte groß hervorgehoben.",
+      "Startkachel: Kurs · Art Nr · Fach im Kasten, darunter das Thema; roter Löschen-Knopf.",
+      "Alle Textfelder: Unterstreichen (U-Knopf, Strg+U).",
+      "Bemerkung im Bogen (für alle und je Arbeit): Schriftgröße wählbar (klein, normal, groß, sehr groß).",
+      "Kompetenzen im EWH: Knopf „+ 🎯“ in der Erwartungszeile, zugeordnete Kompetenzen nebeneinander unter der Lösung.",
+      "Notenschlüssel in Schritt 5: je ganze Note eine Zeile (z. B. 1+ 1 1− bzw. 15 14 13 Punkte), mit Notenwort davor.",
+      "Bewerten: Rasteransicht (Einzeln | Raster): eine Teilaufgabe aller Arbeiten als Kacheln, Mehrfachauswahl (Klick, Shift, Rahmen), Fehlerkategorie für alle gewählten an/aus (Tasten 1–9), „alles richtig“ für Auswahl oder alle übrigen, Filter (alle, offen, mit Kategorie), Kachelgröße, Doppelklick öffnet die Arbeit.",
+      "KI-Korrektur: wählbar, ob Korrekturzeichen und/oder Markierungen in die Arbeit eingetragen werden.",
+      "Schritt 5: „Nur Korrekturzeichen drucken“ – Zeichen-PDF für die Originalblätter, Probedruck mit blasser Arbeit, Verschiebung/Größe einstellbar, leere Seiten und beidseitig.",
+      "Schritt 5: Knopf „Export“ – ZIP mit Ergebnisliste (CSV), Notenverteilung (CSV), allen Daten (JSON) und Klausur-PDF, z. B. für den Ergebnisspiegel in der Schul-Toolbox."
+    ]
+  },
+  {
     "version": "1.1",
     "date": "20.12.2026",
     "items": [
