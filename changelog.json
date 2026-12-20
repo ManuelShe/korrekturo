@@ -1,0 +1,16 @@
+[
+  {
+    "version": "1.0",
+    "date": "20.12.2026",
+    "items": [
+      "Erste Version von Korrekturo zum Veröffentlichen auf GitHub.",
+      "5 Schritte: Kursarbeit & Erwartungshorizont, Scans aufteilen, Aufgabenbereiche, Bewerten, Übersicht & Export.",
+      "Korrigieren mit NRW-Korrekturzeichen, Fehlerkategorien mit Punktabzug, Markierungen (Schlangenlinie, Kreis, Strich, Freihand) und Anmerkungen.",
+      "KI-Korrektur mit Claude: Export als PDF und Anleitung, Import der Antwort als Text oder Datei.",
+      "Stärken & Verbesserungspotential je Arbeit – automatisch aus Kompetenzen oder von der KI formuliert.",
+      "Rückmeldebögen als PDF oder ZIP, mit korrigierter Arbeit; Zeichen in Bogen und Arbeit sind miteinander verlinkt.",
+      "Bemerkung im Bogen für alle oder einzeln, Auswahl der zu exportierenden Arbeiten, Fortschritt auf der Startseite.",
+      "Alle Daten bleiben im Browser; Sicherung als ZIP-Datei."
+    ]
+  }
+]
