@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.1",
+    "date": "20.12.2026",
+    "items": [
+      "iPad/iPhone/Android: App-Symbol für den Home-Bildschirm (apple-touch-icon, Web-App-Manifest)."
+    ]
+  },
+  {
     "version": "1.0",
     "date": "20.12.2026",
     "items": [
