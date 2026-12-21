@@ -1,5 +1,37 @@
 [
   {
+    "version": "1.8",
+    "date": "21.12.2026",
+    "items": [
+      "Zoom beim Bewerten: Die Arbeit wird nur im eigenen Bereich größer (seitlich verschiebbar), nichts rutscht mehr unter die linke Spalte oder überlappt; die Stelle bleibt beim Zoomen im Blick.",
+      "Neues Werkzeug ✋ (Hand): Arbeit verschieben, ohne etwas zu markieren – praktisch am Tablet.",
+      "Angeklicktes Zeichen bzw. angeklickte Markierung bekommt ein rotes ✕ zum Löschen. Der Radierer zieht jetzt einen Bereich auf und löscht alles darin.",
+      "Klick auf die Minuspunkte wählt die Fehlerkategorie gleich zum Markieren aus; wird sie wieder abgewählt, werden ihre Zeichen und Markierungen ausgeblendet.",
+      "Anmerkungen funktionieren jetzt wie Fehlerkategorien (ohne Punktabzug): Liste mit ＋/✓, Zeile anklicken = zum Markieren laden, eigener Text je Arbeit, Lösung im Bogen. Anmerkungen für alle Aufgaben bleiben möglich.",
+      "Neue Fehlerkategorie: bei „Zeichen“ gibt es jetzt „individuell …“ für eigene Zeichen.",
+      "Kopf: Beim Titel neben dem Logo erscheint nach dem Anklicken kein angeschnittener Rahmen mehr.",
+      "Raster: links dieselbe Karte wie bei „Einzeln“ (Erwartungen, Lösung, Fehlerkategorien, Anmerkungen) für die angeklickte Arbeit, oben dieselbe Werkzeugleiste. Kategorie oder Anmerkung wählen, dann Kopf einer Kachel anklicken = hier an/aus, oder direkt in den Ausschnitt klicken/ziehen = Zeichen und Markierung setzen. Je Kachel ✓ = alles richtig, ↗ = Einzelansicht.",
+      "Raster: neue Größe XL – alle Ausschnitte untereinander in voller Breite.",
+      "Neue Markierung ✗ (Taste X): ziehen = durchstreichen, ohne Kategorie auch einfach klicken = Kreuz, z. B. zum Ankreuzen bei Multiple Choice.",
+      "Anmerkungen: Der Stift und „+ neue Anmerkung“ öffnen ein Fenster wie bei den Fehlerkategorien (Zeichen, Text, „Im Bogen“ über/unter den Fehlern, „Gilt für“ diese Arbeit/Aufgabe/alle, Löschen). Typische Zeichen: Nummer, ✓, ★, !, ?, →, s.o., Tipp, NB – oder „individuell“.",
+      "Fenster mit Textfeld: Ein Klick auf „Speichern“ direkt nach dem Tippen geht nicht mehr daneben (die Formatleiste verschwindet erst nach dem Klick).",
+      "Klappt eine Anmerkung auf, klappt die geladene Fehlerkategorie zu (und umgekehrt).",
+      "Raster: „Stärken & Verbesserungspotential“ und „Bemerkung im Bogen“ werden links nicht mehr angezeigt.",
+      "Werkzeugleiste: Rückgängig ↶ und Wiederholen ↷ (auch Strg+Z / Strg+Y) für alles beim Bewerten. Der Hinweistext links ist weg, dafür heißt es jetzt „Markierung (ziehen):“.",
+      "Text an der Arbeit (T): Textfeld mit Formatierung wie überall (fett, kursiv, unterstrichen, Liste) und Formeln; auch beim Bearbeiten.",
+      "Anmerkungs-Fenster: „Lösung im Rückmeldebogen“ (keine / ganze / nur Teile) einstellbar; neue Zeichen ⚠ (Warndreieck) und ⓘ (Info).",
+      "Raster: Klick auf Minuspunkte bzw. ＋/✓ einer Anmerkung wählt sie nur aus – vergeben wird erst per Klick auf eine Arbeit.",
+      "Aufgeklappte Anmerkung hat einen blauen statt roten Rahmen.",
+      "Warndreieck ⚠ und ⓘ werden auf der Arbeit kräftig und größer gezeichnet.",
+      "Bewerten: Knopf „📄 Ganze Arbeit“ zeigt alle Seiten der Arbeit (inkl. Schmierblätter/leere Seiten), „▣ Nur Aufgabe“ wieder die Ausschnitte. Zeichen lassen sich dort ebenso setzen.",
+      "Werkzeugleiste kompakter; Zoom (− 100 % +) und die Werkzeuggruppen bleiben beim Umbruch immer zusammen.",
+      "Raster: Highlight-Werkzeug bleibt aktiv, bis man erneut auf „Highlight: fertig“ klickt (oder Esc) – so lässt sich der Rahmen nacheinander in allen Arbeiten ziehen; danach zeigen die Kacheln den Highlight-Ausschnitt.",
+      "Raster: Werkzeugleiste und Filterleiste (Zeigen/Größe) bleiben beim Scrollen oben stehen.",
+      "Raster: Sprung zu einer anderen Teilaufgabe (1a, 1b …) zeigt sofort deren Highlight-Ausschnitte.",
+      "Je Fehlerkategorie (und Anmerkung) gibt es pro Arbeit nur EIN Korrekturzeichen; weitere Markierungen hängen alle an diesem Zeichen. Ein erneuter Klick verschiebt das Zeichen."
+    ]
+  },
+  {
     "version": "1.7",
     "date": "21.12.2026",
     "items": [
