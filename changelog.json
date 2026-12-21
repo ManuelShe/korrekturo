@@ -1,5 +1,28 @@
 [
   {
+    "version": "1.7",
+    "date": "21.12.2026",
+    "items": [
+      "„Erledigt & weiter“: die nächste Arbeit beginnt immer bei der ersten Teilaufgabe."
+    ]
+  },
+  {
+    "version": "1.6",
+    "date": "21.12.2026",
+    "items": [
+      "Schritt 3: Seiten lassen sich als „🗒 Schmierblatt“ kennzeichnen – sie erscheinen beim Bewerten nicht mehr (auch nicht als Extraseite).",
+      "Schritt 3: Farbkästchen der Aufgaben werden wieder richtig angezeigt (sahen seit 1.5 wie Schalter aus).",
+      "Abdeckkästen: Schriftleiste steht jetzt oben im Textfeld; Textfeld ohne Code (WYSIWYG) – fett/kursiv/unterstrichen auch nur für markierte Teile, Tab/Abstände möglich.",
+      "Abdeckkästen: neue Platzhalter {art} (Typ), {anr} (Nr. der Arbeit), {thema}, {datum}, {kurs}, {fach}, {seiten} (Seitenzahl gesamt), {lehrkraft}.",
+      "Großansicht der Scans: Navigationsknöpfe bleiben immer an derselben Stelle.",
+      "Abdeckkästen: Umrandung per Bildknöpfen wählbar (keine, Linie, Striche, Punkte, doppelt), dazu Stärke und Farbe.",
+      "Abdeckkästen: Ebenen – „Ganz nach vorne“, „nach vorne“, „nach hinten“, „Ganz nach hinten“; die Liste zeigt den obersten Kasten zuerst.",
+      "Abdeckkästen ausblenden: die gestrichelte Umrisslinie bleibt sichtbar, damit man sieht, was der Kasten verdeckt.",
+      "Schritt 3: zusätzlich „▢ Leere Seite“; Schmierblätter und leere Seiten werden beim Bewerten ausgeblendet und in der beigelegten korrigierten Arbeit mit einem Stempel gekennzeichnet.",
+      "Schritt 3: Kopfzeile jeder Seite aufgeräumt – genau so breit wie die Seite, Knöpfe rechts, „Extraseite“ als kleines Etikett (Erklärung beim Darüberfahren); Seiten stehen sauber untereinander."
+    ]
+  },
+  {
     "version": "1.5",
     "date": "20.12.2026",
     "items": [
