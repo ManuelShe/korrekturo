@@ -1,5 +1,15 @@
 [
   {
+    "version": "2.1",
+    "date": "22.12.2026",
+    "items": [
+      "iPad/Safari: Rückmeldebogen (Vorschau und PDF) wird wieder richtig gezeichnet.",
+      "Kopfleiste auf dem Tablet: Thema und Schrittnamen bleiben sichtbar (bei Platzmangel Kurznamen); „✓ gespeichert“ erscheint unter 💾.",
+      "Bewerten: Sprungleiste (1a 1b … Alle) bleibt beim Scrollen oben.",
+      "Tafelansicht in der Übersicht: deutlich größere Schrift."
+    ]
+  },
+  {
     "version": "2.0",
     "date": "22.12.2026",
     "items": [
