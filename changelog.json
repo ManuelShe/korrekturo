@@ -1,5 +1,13 @@
 [
   {
+    "version": "2.2",
+    "date": "22.12.2026",
+    "items": [
+      "iPad/Safari: Rückmeldebogen (Vorschau und PDF) wird jetzt vollständig richtig gezeichnet.",
+      "iPad/Safari: Beim Bewerten bleibt die linke Spalte mit der Sprungleiste (1a 1b … Alle) beim Scrollen stehen."
+    ]
+  },
+  {
     "version": "2.1",
     "date": "22.12.2026",
     "items": [
