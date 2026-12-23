@@ -1,5 +1,15 @@
 [
   {
+    "version": "2.3",
+    "date": "23.12.2026",
+    "items": [
+      "KI-Korrektur kennt Multiple Choice: bewertet jede Aussage und legt Ankreuz-Aufgaben bei Bedarf selbst an.",
+      "KI-Korrektur: mehrfache Fehlerkategorien (ein Zeichen je Vorkommen) und Standard-Lösungsanzeige der Anmerkungskarten.",
+      "KI-Korrektur setzt keine Ausschnitte: Sie beschreibt die Fehlerstelle in Worten, Ausschnitte entstehen nur beim händischen Korrigieren.",
+      "Von der KI als voll richtig bewertete Teilaufgaben zählen als bewertet."
+    ]
+  },
+  {
     "version": "2.2",
     "date": "22.12.2026",
     "items": [
