@@ -1,5 +1,13 @@
 [
   {
+    "version": "2.6",
+    "date": "24.12.2026",
+    "items": [
+      "Multiple Choice: Tasten 1–9 schalten die Aussagen (erst ✓, dann ✗), Fehlerkategorien zeigen dann keine Tastennummern.",
+      "KI: setzt bei Multiple Choice mit aktivierten Korrekturzeichen ✓ bzw. das Fehlerzeichen neben jede Aussage."
+    ]
+  },
+  {
     "version": "2.5",
     "date": "24.12.2026",
     "items": [
