@@ -1,5 +1,18 @@
 [
   {
+    "version": "2.7",
+    "date": "24.12.2026",
+    "items": [
+      "Sprachliche Richtigkeit: Sprachzeichen R Z G W A Sb (Umschalt+Taste) mit „falsch → richtig“; bei Z Satzzeichen, fehlt/überflüssig und Regel, bei W, A, Sb die Fehlerart. Karte „Sprache“, Abschnitt im Bogen, Statistik im Kurs.",
+      "Notenabsenkung wegen gehäufter Verstöße entscheidest du je Arbeit (Orientierung Fehler je Seite, Hinweise aus APO-S I und APO-GOSt); „Sprachfehler nicht werten“ bei Nachteilsausgleich.",
+      "KI: „Fachlich“, „Fachlich + Sprache“ oder „Nur Sprache“; Sprachzeichen landen bei freiem Korrekturrand im Rand. Highlights setzt die KI in jedem Modus, bei verteilter Bearbeitung mehrere.",
+      "Mehrere Highlights je Teilaufgabe: + im Kopf, Hinweis unter dem Highlight springt zum nächsten, ✕ löscht einzeln.",
+      "Fach-Profil (Mathematik, Naturwissenschaften, Technik, Deutsch, Fremdsprachen, allgemein) steuert Korrekturzeichen, häufige Fehler und KI-Hinweise; Feld „Fach“ mit Vorschlägen.",
+      "PDF: Zeichen in der korrigierten Arbeit zeigen beim Darüberfahren den Hinweis (Fehler, Anmerkung, Sprachfehler) und springen per Klick in den Bogen und zurück; Sprung-Links im Bogen wieder zuverlässig klickbar.",
+      "Hinweisfenster beim Hovern über Sprachzeichen; verdeckt nicht mehr das geöffnete Zeichenfenster."
+    ]
+  },
+  {
     "version": "2.6",
     "date": "24.12.2026",
     "items": [
