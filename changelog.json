@@ -1,5 +1,19 @@
 [
   {
+    "version": "2.5",
+    "date": "24.12.2026",
+    "items": [
+      "Ähnliche Lösungen: ≈ öffnet das Raster zum Ankreuzen, dann „Ausgewählte vergleichen“ – Verdacht setzen (≈ gelb, Vermerk in der Notiz, Notizfeld), Hinweis setzen/entfernen, Punkte je Arbeit auf 0 setzen.",
+      "Bogen: Verdachts-Hinweis mit Rahmen direkt unter der Aufgabe, mit den betroffenen Teilaufgaben.",
+      "Bewerten: private Notiz je Arbeit (nur für dich, nie im Bogen oder Export); obere Leiste übersichtlicher geordnet.",
+      "Raster: mehrere Seiten einer Teilaufgabe je Kachel mit ‹ › durchblättern.",
+      "Bogen-Ende: Notenschlüssel, Note und die beiden Unterschriftsfelder einzeln schaltbar, passende Spaltenbreiten; Unterschrift der Lehrkraft wird gemerkt und lässt sich laden.",
+      "Stempel „Noch nicht fertig bewertet“ mittig über den Unterschriften; Schmierblatt-Stempel in der Blattmitte.",
+      "„Was ist Korrekturo?“: Animation überarbeitet (u. a. Seite verschieben, Bereiche aufspannen), blinkt beim ersten Aufruf.",
+      "Augen-Knopf an den Erwartungen entfernt."
+    ]
+  },
+  {
     "version": "2.4",
     "date": "23.12.2026",
     "items": [
