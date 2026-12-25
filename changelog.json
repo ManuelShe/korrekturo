@@ -1,5 +1,16 @@
 [
   {
+    "version": "3.1",
+    "date": "25.12.2026",
+    "items": [
+      "Highlights nachträglich anpassen (✎: Ecken ziehen, verschieben); Hinweis-Pillen verdecken nichts mehr und blenden aus; KI setzt Highlights weniger kleinteilig.",
+      "Bogen: Lösungen nie doppelt – überlappende Lösungen in einer gemeinsamen Zelle („Γ Af LÖSUNG“).",
+      "PDF-Bogen: Seitenumbruch in Tabellen nur an einer Tabellenlinie, keine abgeschnittenen Zeilen.",
+      "„Richtig!“ ist keine Standard-Anmerkung mehr (steht im Bogen automatisch).",
+      "KI: Multiple Choice komplett richtig = ein Haken; Fortschrittsbalken beim Import der KI-Antwort."
+    ]
+  },
+  {
     "version": "3.0",
     "date": "25.12.2026",
     "items": [
