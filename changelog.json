@@ -1,5 +1,17 @@
 [
   {
+    "version": "3.3",
+    "date": "25.12.2026",
+    "items": [
+      "Notiz: Verdachts-Vermerke kompakt – ein Block je „ähnlich wie …“, Teilaufgaben als Chips zum Öffnen.",
+      "KI: Anmerkungen auch zu einer Erwartung, Zeichen zur Anmerkung wo sinnvoll, Abschreib-Begründung nur zur jeweiligen Teilaufgabe.",
+      "Ausschnitt im Rückmeldebogen per ✕ entfernen (nur diese Arbeit).",
+      "Tablet: Korrekturzeichen leichter zu treffen und zu verschieben.",
+      "Teilaufgaben-Kärtchen rötlich, wenn die KI dort unsicher war.",
+      "„Erledigt & weiter“ springt nach der letzten Arbeit zur nächsten Aufgabe."
+    ]
+  },
+  {
     "version": "3.2",
     "date": "25.12.2026",
     "items": [
