@@ -1,5 +1,17 @@
 [
   {
+    "version": "3.2",
+    "date": "25.12.2026",
+    "items": [
+      "Erwartung mit 📍: Zeichen in der Arbeit zeigt ✓ / (✓) / Γ je nach Erfüllung; KI darf Γ bei Fehlendem setzen.",
+      "Highlight-Knopf schaltet Highlights an/aus (Einzeln + Raster), kleines + setzt neue; Griffe und Pillen immer in normaler Größe.",
+      "Verdacht: Aufgabe wechseln ohne den Vergleich zu verlassen, gelbes ≈ in der Kachel öffnet den Verdacht direkt, „≈ Verdacht öffnen“ in der Notiz, Notiz zum Verdacht mit Formeln.",
+      "Raster aufgeräumt: kein ✓- und ≈-Knopf mehr im Kachelkopf, Filter „nicht erledigt“.",
+      "Linke Leiste und Erwartungshorizont entschlackt: weniger Hinweistexte und Labels, Bedienknöpfe dezent bis zum Darüberfahren.",
+      "Kleinere Korrekturen: Punkte bleiben im Rahmen, Knopfbeschriftungen mittig."
+    ]
+  },
+  {
     "version": "3.1",
     "date": "25.12.2026",
     "items": [
