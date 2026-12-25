@@ -1,5 +1,19 @@
 [
   {
+    "version": "3.0",
+    "date": "25.12.2026",
+    "items": [
+      "Neue Bewertung für alle Fächer: Erwartungen abhaken (starten bei 0; grüner ✓, gelber (✓), rotes ✗), darunter je Erwartung eigene Fehlerkategorien und Anmerkungen; alte Bewertungen werden punktgleich umgestellt.",
+      "Rückmeldebogen als Tabelle (je Erwartung eine Zeile mit ✓/(✓)/✗ und Punkten), Stempel „noch nicht fertig bewertet“, „Richtig!“ ohne Erwartungen; roter Erwartungs-✓ in der Arbeit ↔ Bogen verlinkt.",
+      "„🧪 Beispiel ausprobieren“: je Fach (Mathe, Deutsch, Englisch) ein Beispiel aus SEK I und SEK II, Stand wählbar; Rundgang mit blinkendem nächsten Schritt.",
+      "Handy und Tablet: Kopf, Leisten, Fenster und Schritt 1–4 passen ab 360 px; Zwei-Finger-Zoom, Hand als Grundeinstellung, Antippen eines Zeichens zeigt sein Hinweisfenster (verdeckt es nie).",
+      "Aufgabenbereiche (Schritt 3) sind optional; „Direkt bewerten“ aus Schritt 2.",
+      "Multiple Choice auch an einer Erwartung (Leiste und Anmerkungen dort); Fach-abhängige Standard-Anmerkungen.",
+      "KI-Korrektur kennt das Abhaken, Anrede wählbar (Du/Sie); KI-Knöpfe standardmäßig an.",
+      "Safari/iPad/iPhone: PDFs gehen nicht mehr verloren, Datenbank- und Bildspeicher-Fehler behoben."
+    ]
+  },
+  {
     "version": "2.7",
     "date": "24.12.2026",
     "items": [
